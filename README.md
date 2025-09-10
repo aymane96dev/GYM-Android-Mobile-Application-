@@ -64,11 +64,11 @@ It uses an **SQLite database** stored on the device’s memory to manage data th
   ![Login Page](screenshots/Login.jpg)
 
 - ### Home Page (dashboard with navigation buttons)
-  ![Home Page](screenshots/home.jpg)
+  ![Home Page](screenshots/Home.jpg)
 
 - ### DropList Page 
   ![Members](screenshots/DropList.jpg)
-  
+
 - **Member Management**
 - **Subscription Management**
 - **Trainer Management**
