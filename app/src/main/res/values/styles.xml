@@ -1,0 +1,22 @@
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@android:color/holo_blue_bright</item>
+        <item name="colorPrimaryDark">@android:color/holo_blue_dark</item>
+        <item name="colorAccent">@android:color/holo_blue_bright</item>
+    </style>
+
+    <style name="AppTheme.NoActionBar" >
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+    </style>
+
+   <!-- <style name="AppTheme.ChangeBarActionColor" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#010F60</item>
+        <item name="colorPrimaryDark">#00158C</item>
+        <item name="colorAccent">#010F60</item>
+    </style> -->
+
+</resources>

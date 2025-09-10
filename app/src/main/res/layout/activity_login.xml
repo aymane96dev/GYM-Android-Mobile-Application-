@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="10dp"
+    android:background="@color/colorSecond"
+    tools:context=".LoginActivity">
+    
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:layout_gravity="center"
+            android:text="Connectez-vous \n à votre compte"
+            android:textColor="@android:color/black"
+            android:textSize="25dp"
+            android:textStyle="bold">
+        </TextView>
+        
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="40dp">
+
+             <ImageView
+                 android:layout_width="120dp"
+                 android:layout_height="120dp"
+                 android:src="@drawable/gym2">
+             </ImageView>
+        </LinearLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="280dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="35dp"
+            android:layout_gravity="center"
+            android:background="@drawable/btn"
+            android:elevation="5dp"
+            android:paddingLeft="15dp"
+            android:textColorHint="@android:color/secondary_text_dark">
+            <com.google.android.material.textfield.TextInputEditText
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:id="@+id/email"
+                android:hint="Entrez votre email"
+                android:inputType="textEmailAddress"
+                android:textSize="15dp">
+
+            </com.google.android.material.textfield.TextInputEditText>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="280dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="35dp"
+            app:passwordToggleEnabled="true"
+            android:layout_gravity="center"
+            android:background="@drawable/btn"
+            android:elevation="5dp"
+            android:paddingLeft="15dp"
+            android:textColorHint="@android:color/secondary_text_dark">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:id="@+id/password"
+                android:inputType="textPassword"
+                android:hint="Entrez votre mot de passe"
+                android:textSize="15dp">
+            </com.google.android.material.textfield.TextInputEditText>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <Button
+            android:layout_width="220dp"
+            android:layout_height="45dp"
+            android:id="@+id/cnx"
+            android:layout_marginTop="50dp"
+            android:layout_gravity="center"
+            android:background="@drawable/btn_inscription"
+            android:elevation="5dp"
+            android:textSize="20dp"
+            android:text="Connectez-vous"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white">
+        </Button>
+
+        <TextView
+            android:layout_width="200dp"
+            android:id="@+id/LinkSignup"
+            android:clickable="true"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:layout_gravity="center"
+            android:text="@string/move_to_sign_up"
+            android:textColor="@android:color/holo_blue_light"
+            android:onClick="GoToSignUp">
+        </TextView>
+
+    </LinearLayout>
+
+</RelativeLayout>

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="10dp"
+    android:background="@color/colorSecond"
+    tools:context=".MainActivity">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="4dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:text="Créez votre \n compte"
+            android:textColor="@android:color/black"
+            android:textSize="25dp"
+            android:textStyle="bold">
+
+        </TextView>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="280dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="35dp"
+            android:background="@drawable/btn"
+            android:elevation="5dp"
+            android:paddingLeft="15dp"
+            android:textColorHint="@android:color/secondary_text_dark">
+            <com.google.android.material.textfield.TextInputEditText
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:id="@+id/username"
+                android:hint="Entrez le nom d'utilisateur"
+                android:inputType="text"
+                android:textSize="15dp">
+            </com.google.android.material.textfield.TextInputEditText>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="280dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="35dp"
+            android:background="@drawable/btn"
+            android:elevation="5dp"
+            android:paddingLeft="15dp"
+            android:textColorHint="@android:color/secondary_text_dark">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:id="@+id/email"
+                    android:hint="Entrez votre email adresse"
+                    android:inputType="textEmailAddress"
+                    android:textSize="15dp">
+                </com.google.android.material.textfield.TextInputEditText>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="280dp"
+            android:layout_height="50dp"
+            app:passwordToggleEnabled="true"
+            android:layout_marginTop="35dp"
+            android:background="@drawable/btn"
+            android:elevation="5dp"
+            android:paddingLeft="15dp"
+            android:textColorHint="@android:color/secondary_text_dark">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:id="@+id/password"
+                android:hint="Entrez votre mot de passe"
+                android:inputType="textPassword"
+                android:textSize="15dp">
+
+            </com.google.android.material.textfield.TextInputEditText>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="280dp"
+            android:layout_height="50dp"
+            app:passwordToggleEnabled="true"
+            android:layout_marginTop="35dp"
+            android:background="@drawable/btn"
+            android:elevation="5dp"
+            android:paddingLeft="15dp"
+            android:textColorHint="@android:color/secondary_text_dark">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:id="@+id/conf_pass"
+                android:hint="Confirmez votre mot de passe"
+                android:inputType="textPassword"
+                android:textSize="15dp">
+            </com.google.android.material.textfield.TextInputEditText>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <Button
+            android:layout_width="220dp"
+            android:layout_height="45dp"
+            android:id="@+id/btn_ins"
+            android:layout_marginTop="50dp"
+            android:background="@drawable/btn_inscription"
+            android:elevation="5dp"
+            android:text="Inscrivez-vous"
+            android:textSize="20dp"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"></Button>
+
+        <TextView
+            android:layout_width="200dp"
+            android:id="@+id/LinkSignin"
+            android:clickable="true"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="@string/move_to_sign_in"
+            android:textColor="@android:color/holo_blue_light"
+            android:onClick="GoToSignIn">
+
+        </TextView>
+    </LinearLayout>
+    <!--    <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="120dp"
+            android:layout_height="200dp"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="100dp"
+            app:srcCompat="@drawable/gym2" /> -->
+
+
+
+</RelativeLayout>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Gym Application</string>
+    <string name="move_to_sign_in"> <u> Connectez-vous à votre compte </u> </string>
+    <string name="move_to_sign_up"> <u> Créez un compte si vous n\'avez \n pas un </u> </string>
+</resources>

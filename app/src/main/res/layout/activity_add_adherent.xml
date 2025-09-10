@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AddAdherentActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="70dp"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center"
+                android:text="Ajouter un adhérent"
+                android:textColor="#515151"
+                android:textSize="20dp"
+                android:textStyle="bold"
+                android:layout_weight="1">
+            </TextView>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:weightSum="2"
+            android:padding="4dp"
+            android:layout_marginLeft="50dp"
+            android:layout_marginRight="50dp"
+            android:layout_marginTop="20dp">
+
+            <EditText
+                android:layout_width="match_parent"
+                android:id="@+id/adht_nom"
+                android:layout_height="45dp"
+                android:fontFamily="sans-serif-medium"
+                android:layout_gravity="left"
+                android:hint="Entrez le nom d'adhérent"
+                android:textColor="#777676"
+                android:textSize="15sp"
+                android:background="@drawable/btn"
+                android:layout_marginTop="10dp">
+            </EditText>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:id="@+id/adht_prenom"
+                android:layout_height="45dp"
+                android:fontFamily="sans-serif-medium"
+                android:layout_gravity="left"
+                android:hint="Entrez le prénom d'adhérent"
+                android:textColor="#777676"
+                android:textSize="15sp"
+                android:background="@drawable/btn"
+                android:layout_marginTop="10dp">
+            </EditText>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:id="@+id/adht_adresse"
+                android:layout_height="45dp"
+                android:fontFamily="sans-serif-medium"
+                android:layout_gravity="left"
+                android:hint="Entrez l'adresse d'adhérent"
+                android:textColor="#777676"
+                android:textSize="15sp"
+                android:background="@drawable/btn"
+                android:layout_marginTop="10dp">
+            </EditText>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:id="@+id/adht_ville"
+                android:layout_height="45dp"
+                android:fontFamily="sans-serif-medium"
+                android:layout_gravity="left"
+                android:hint="Entrez la ville d'adhérent"
+                android:textColor="#777676"
+                android:textSize="15sp"
+                android:background="@drawable/btn"
+                android:layout_marginTop="10dp">
+            </EditText>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:id="@+id/adht_date"
+                android:layout_height="45dp"
+                android:inputType="date"
+                android:fontFamily="sans-serif-medium"
+                android:layout_gravity="left"
+                android:text="Choississez la date de naissance"
+                android:textSize="15sp"
+                android:background="@drawable/btn"
+                android:layout_marginTop="10dp">
+            </TextView>
+
+            <Button
+                android:layout_width="220dp"
+                android:layout_height="45dp"
+                android:id="@+id/adht_savebtn"
+                android:layout_marginTop="30dp"
+                android:layout_gravity="center"
+                android:background="@drawable/btn_inscription"
+                android:elevation="5dp"
+                android:textSize="20dp"
+                android:text="Enregistrez"
+                android:textAllCaps="false"
+                android:textColor="@android:color/white">
+            </Button>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>
